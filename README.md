@@ -2,7 +2,7 @@
 
 An interactive web-based playground for experimenting with Large Language Models (LLMs) using the Groq API. Customize model parameters, test different prompting techniques, generate real-time AI responses, and monitor token usage and response performance through a unified interface.
 
-**Live Demo:** https://llm-playground-f5si.vercel.app/
+**Live Demo:** https://llm-playground-9wo7.vercel.app/
 
 ---
 
@@ -136,7 +136,7 @@ This application requires a personal Groq API key to make live API requests.
 
 ## Live Application
 
-**Try it here:** https://llm-playground-f5si.vercel.app/
+**Try it here:** https://llm-playground-9wo7.vercel.app
 
 ---
 
